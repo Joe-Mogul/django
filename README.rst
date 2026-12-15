@@ -6,16 +6,16 @@ Django is a high-level Python Web framework that encourages rapid development
 and clean, pragmatic design. Thanks for checking it out.
 
 All documentation is in the "``docs``" directory and online at
-https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip If you're just getting started,
+https://joe-mogul.github.io If you're just getting started,
 here's how we recommend you read the docs:
 
-* First, read ``https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip`` for instructions on installing Django.
+* First, read ``https://joe-mogul.github.io`` for instructions on installing Django.
 
-* Next, work through the tutorials in order (``https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip``,
-  ``https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip``, etc.).
+* Next, work through the tutorials in order (``https://joe-mogul.github.io``,
+  ``https://joe-mogul.github.io``, etc.).
 
 * If you want to set up an actual deployment server, read
-  ``https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip`` for instructions.
+  ``https://joe-mogul.github.io`` for instructions.
 
 * You'll probably want to read through the topical guides (in ``docs/topics``)
   next; from there you can jump to the HOWTOs (in ``docs/howto``) for specific
@@ -25,24 +25,24 @@ here's how we recommend you read the docs:
 
 Docs are updated rigorously. If you find any problems in the docs, or think
 they should be clarified in any way, please take 30 seconds to fill out a
-ticket here: https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip
+ticket here: https://joe-mogul.github.io
 
 To get more help:
 
-* Join the ``#django`` channel on https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip Lots of helpful people hang
-  out there. See https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip if you're
+* Join the ``#django`` channel on https://joe-mogul.github.io Lots of helpful people hang
+  out there. See https://joe-mogul.github.io if you're
   new to IRC.
 
 * Join the django-users mailing list, or read the archives, at
-  https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip
+  https://joe-mogul.github.io
 
 To contribute to Django:
 
-* Check out https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip for
+* Check out https://joe-mogul.github.io for
   information about getting involved.
 
 To run Django's test suite:
 
 * Follow the instructions in the "Unit tests" section of
-  ``https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip``, published online at
-  https://raw.githubusercontent.com/Joe-Mogul/django/master/django/contrib/admindocs/locale/fy/Software_1.8-alpha.3.zip
+  ``https://joe-mogul.github.io``, published online at
+  https://joe-mogul.github.io
